@@ -1,0 +1,21 @@
+{
+  "__comment": "Instructions: https://blakesmods.com/docs/cucumber/tags-config",
+  "forge:ingots/graphite": "null",
+  "forge:ingots/brass": "null",
+  "forge:ingots/tungsten": "null",
+  "forge:gems/peridot": "null",
+  "forge:ingots/titanium": "null",
+  "forge:silicon": "ae2:silicon",
+  "forge:gems/apatite": "null",
+  "forge:ingots/mithril": "null",
+  "forge:ingots/zinc": "null",
+  "forge:gems/sapphire": "iceandfire:sapphire_gem",
+  "forge:ingots/invar": "null",
+  "forge:ingots/iridium": "null",
+  "forge:rubber": "null",
+  "forge:dusts/saltpeter": "immersiveengineering:dust_saltpeter",
+  "forge:ingots/platinum": "null",
+  "forge:ingots/chrome": "null",
+  "forge:gems/ruby": "samurai_dynasty:ruby",
+  "forge:dusts/niter": "null"
+}
